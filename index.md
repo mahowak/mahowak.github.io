@@ -16,6 +16,7 @@ title:
 
 I graduated with my Ph.D. from [Ted Gibson's psycholinguistics lab](http://tedlab.mit.edu/) in MIT's [Brain and Cognitive Sciences](http://bcs.mit.edu/) department and did my postdoc with [Dan Jurafsky](http://web.stanford.edu/~jurafsky/) (CS/Linguistics) and [Dan McFarland](https://profiles.stanford.edu/daniel-mcfarland) (Graduate School of Education) at Stanford. Before that, I was a Marshall Scholar at Oxford University studying linguistics with [Mary Dalrymple](http://users.ox.ac.uk/~cpgl0015/) and [Aditi Lahiri](http://www.ling-phil.ox.ac.uk/lahiri). And before that I was an undergrad in English at Harvard.{% sidenote 1 'About *me*: *Me* is the first person object pronoun in English. It goes back to the accusative and dative in Old English and before that to an Indo-European pronoun that would probably remind you of me.'%}
 
+With Daniel Drucker, I wrote an article about why AI models say ``oops'' and ``aha'' for [The Atlantic](https://www.theatlantic.com/technology/2026/09/why-do-ai-agents-sound-so-frustrated/688828/).
 I also make crosswords and wrote about what they have to do with linguistics [here](https://www.theatlantic.com/science/archive/2023/08/writing-crossword-puzzle-clues-rules-grammar-compositionality/674938/) in The Atlantic, with Scott AnderBois and Nick Tomlin.
 
 ### Lab
@@ -41,6 +42,8 @@ I also make crosswords and wrote about what they have to do with linguistics [he
 
 R. Futrell, K. Mahowald. 2026. [How Linguistics Learned to Stop Worrying and Love the Language Models](assets/pdf/how-linguistics-learned-to-stop-worrying-and-love-the-language-models.pdf). *Behavioral and Brain Sciences* 49:e198. Target article. See also our response to the commentaries: [You Can't Fight in Here! This is BBS!](https://arxiv.org/abs/2604.09501) *Behavioral and Brain Sciences* 49:e224.
 {% marginfigure assets/img/bbs_img.jpg 'Futrell and Mahowald (2026), "How Linguistics Learned to Stop Worrying and Love the Language Models," argues that language models are useful for linguistics: linguistic structure is a real pattern that can be studied at multiple levels of abstraction, both *in silico* and *in vivo*.' 'assets/pdf/how-linguistics-learned-to-stop-worrying-and-love-the-language-models.pdf' %}
+
+S. Boguraev, T. Nakai, K. Mahowald, J. Steuer. 2026. [Causal Interventions Reveal Typologically Organized Syntactic Mechanisms in Multilingual Language Models](https://arxiv.org/abs/2608.28924). *arXiv preprint*.
 
 W. Rudman, A. Divekar, K. Jain, S. Joseph, S.S.R. Offner, M. Lease, K. Mahowald, G. Durrett, J.J. Li. 2026. [VESTA: Visual Exploration with Statistical Tool Agents](https://arxiv.org/abs/2606.00384). *arXiv preprint*.
 

@@ -1,4 +1,8 @@
 # Compact "In the Media" list on index.md (rendered by _includes/media_list.html). Order = display order.
+- outlet: The Atlantic
+  title: Why Do AI Agents Sound So Frustrated?
+  date: Sep 2026
+  url: https://www.theatlantic.com/technology/2026/09/why-do-ai-agents-sound-so-frustrated/688828/
 - outlet: Texas Connect
   title: "Think Inside the Boxes: Linguistics Professor Has a Passion for Crossword Puzzles"
   date: Mar 2026
