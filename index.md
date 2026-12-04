@@ -43,7 +43,15 @@ I also make crosswords and wrote about what they have to do with linguistics [he
 R. Futrell, K. Mahowald. 2026. [How Linguistics Learned to Stop Worrying and Love the Language Models](assets/pdf/how-linguistics-learned-to-stop-worrying-and-love-the-language-models.pdf). *Behavioral and Brain Sciences* 49:e198. Target article. See also our response to the commentaries: [You Can't Fight in Here! This is BBS!](https://arxiv.org/abs/2604.09501) *Behavioral and Brain Sciences* 49:e224.
 {% marginfigure assets/img/bbs_img.jpg 'Futrell and Mahowald (2026), "How Linguistics Learned to Stop Worrying and Love the Language Models," argues that language models are useful for linguistics: linguistic structure is a real pattern that can be studied at multiple levels of abstraction, both *in silico* and *in vivo*.' 'assets/pdf/how-linguistics-learned-to-stop-worrying-and-love-the-language-models.pdf' %}
 
-S. Boguraev, T. Nakai, K. Mahowald, J. Steuer. 2026. [Causal Interventions Reveal Typologically Organized Syntactic Mechanisms in Multilingual Language Models](https://arxiv.org/abs/2608.28924). *arXiv preprint*.
+D. Sutter, Q. Yao, S. Boguraev, J. Minder, A. Di Maio, T. Hofmann, K. Mahowald, T. Pimentel. 2026. [Parasite Features: Causal Abstraction Through Spurious Pathways](https://arxiv.org/abs/2611.26711). NeurIPS 2026.
+
+Q. Yao, S. Boguraev, T. Pimentel, K. Mahowald. 2026. [The Emergence and Sparsification of a Syntactic Circuit](https://arxiv.org/abs/2610.33299). EMNLP 2026.
+
+T.H. Clark, M.B. Martin, K. Mahowald. 2026. [Why is AI-generated language so hard to understand?](https://arxiv.org/abs/2610.29162). *arXiv preprint*.
+
+J. Barua, K. Mahowald, W. Rudman. 2026. [Vision-Language Models Integrate Conflicting Evidence Like Biased Bayesian Observers](https://arxiv.org/abs/2610.19407). *arXiv preprint*.
+
+S. Boguraev, T. Nakai, K. Mahowald, J. Steuer. 2026. [Causal Interventions Reveal Typologically Organized Syntactic Mechanisms in Multilingual Language Models](https://arxiv.org/abs/2608.28924). EACL 2027.
 
 W. Rudman, A. Divekar, K. Jain, S. Joseph, S.S.R. Offner, M. Lease, K. Mahowald, G. Durrett, J.J. Li. 2026. [VESTA: Visual Exploration with Statistical Tool Agents](https://arxiv.org/abs/2606.00384). *arXiv preprint*.
 
