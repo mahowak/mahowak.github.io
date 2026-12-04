@@ -16,7 +16,7 @@ title:
 
 I graduated with my Ph.D. from [Ted Gibson's psycholinguistics lab](http://tedlab.mit.edu/) in MIT's [Brain and Cognitive Sciences](http://bcs.mit.edu/) department and did my postdoc with [Dan Jurafsky](http://web.stanford.edu/~jurafsky/) (CS/Linguistics) and [Dan McFarland](https://profiles.stanford.edu/daniel-mcfarland) (Graduate School of Education) at Stanford. Before that, I was a Marshall Scholar at Oxford University studying linguistics with [Mary Dalrymple](http://users.ox.ac.uk/~cpgl0015/) and [Aditi Lahiri](http://www.ling-phil.ox.ac.uk/lahiri). And before that I was an undergrad in English at Harvard.{% sidenote 1 'About *me*: *Me* is the first person object pronoun in English. It goes back to the accusative and dative in Old English and before that to an Indo-European pronoun that would probably remind you of me.'%}
 
-With Daniel Drucker, I wrote an article about why AI models say ``oops'' and ``aha'' for [The Atlantic](https://www.theatlantic.com/technology/2026/09/why-do-ai-agents-sound-so-frustrated/688828/).
+With Daniel Drucker, I wrote an article about why AI models say "oops" and "aha" for [The Atlantic](https://www.theatlantic.com/technology/2026/09/why-do-ai-agents-sound-so-frustrated/688828/).
 I also make crosswords and wrote about what they have to do with linguistics [here](https://www.theatlantic.com/science/archive/2023/08/writing-crossword-puzzle-clues-rules-grammar-compositionality/674938/) in The Atlantic, with Scott AnderBois and Nick Tomlin.
 
 ### Lab

@@ -1,4 +1,8 @@
 # Compact "In the Media" list on index.md (rendered by _includes/media_list.html). Order = display order.
+- outlet: Quanta
+  title: New Research Tests Whether AI Models Know Their Own Thoughts
+  date: Nov 2026
+  url: https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/
 - outlet: The Atlantic
   title: Why Do AI Agents Sound So Frustrated?
   date: Sep 2026
