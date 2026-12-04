@@ -51,6 +51,8 @@ T.H. Clark, M.B. Martin, K. Mahowald. 2026. [Why is AI-generated language so har
 
 J. Barua, K. Mahowald, W. Rudman. 2026. [Vision-Language Models Integrate Conflicting Evidence Like Biased Bayesian Observers](https://arxiv.org/abs/2610.19407). *arXiv preprint*.
 
+S. Boguraev, Q. Yao, K. Misra, K. Mahowald. 2026. [Language Models and Experimental Syntax](https://ling.auf.net/lingbuzz/010525). *LingBuzz preprint*.
+
 S. Boguraev, T. Nakai, K. Mahowald, J. Steuer. 2026. [Causal Interventions Reveal Typologically Organized Syntactic Mechanisms in Multilingual Language Models](https://arxiv.org/abs/2608.28924). EACL 2027.
 
 W. Rudman, A. Divekar, K. Jain, S. Joseph, S.S.R. Offner, M. Lease, K. Mahowald, G. Durrett, J.J. Li. 2026. [VESTA: Visual Exploration with Statistical Tool Agents](https://arxiv.org/abs/2606.00384). *arXiv preprint*.
