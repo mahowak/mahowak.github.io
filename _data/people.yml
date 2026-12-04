@@ -9,6 +9,10 @@ current:
     url: https://wrudman.github.io
     img: rudman.jpg
     now: Postdoc
+  - name: Gaurav Kamath
+    url: https://grvkamath.github.io
+    img: kamath.jpg
+    now: Postdoc
   - name: Sasha Boguraev
     url: https://sashaboguraev.github.io
     img: boguraev.jpg
