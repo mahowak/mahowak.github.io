@@ -21,6 +21,10 @@ current:
     url: https://dounick.github.io
     img: yao.jpg
     now: PhD student
+  - name: Matias Martin
+    url: https://mbmartin1.github.io
+    img: martin.jpg
+    now: Undergrad
 
 postdoc_alumni:
   - name: Kanishka Misra
