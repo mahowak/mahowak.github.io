@@ -27,6 +27,9 @@ I also make crosswords and wrote about what they have to do with linguistics [he
 <h4 class="people-heading">Postdoc alumni</h4>
 {% include people.html people=site.data.people.postdoc_alumni %}
 
+<h4 class="people-heading">Visitor alumni</h4>
+{% include people.html people=site.data.people.visiting_alumni %}
+
 <h4 class="people-heading">Undergrad / postbac alumni</h4>
 {% include people.html people=site.data.people.undergrad_alumni %}
 

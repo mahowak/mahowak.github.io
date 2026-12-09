@@ -36,6 +36,12 @@ postdoc_alumni:
     img: weissweiler.jpg
     now: Assistant Professor, Leipzig University
 
+visiting_alumni:
+  - name: Agnese Lombardi
+    url: https://agneselombardi.github.io
+    img: lombardi.jpg
+    now: Postdoc, IUSS Pavia (PhD, Pisa)
+
 undergrad_alumni:
   - name: Siyuan Song
     url: https://siyuansong.site
@@ -56,9 +62,6 @@ undergrad_alumni:
 
 # Committee mentees etc. — rendered as a plain list (no photos).
 committee:
-  - name: Agnese Lombardi
-    url: https://agneselombardi.github.io
-    now: Postdoc, IUSS Pavia (PhD, Pisa)
   - name: Ben Lipkin
     url: https://benlipkin.github.io
     now: Research Scientist (PhD, MIT)
